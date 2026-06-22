@@ -1,5 +1,4 @@
 # Netflix-SQL-Project
-#  Netflix Content Analysis — SQL Project
 
 A data analysis project using **PostgreSQL** to explore and extract business insights from a Netflix dataset containing 8000+ records.
 
